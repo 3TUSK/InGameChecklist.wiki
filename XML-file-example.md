@@ -1,14 +1,14 @@
 ````xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<LocalChecklist>
-<task name="Achang">Make Railcraft fun again!!! </task>
-<task name="xyf">What the heck it is?! </task>
-<task name="test">This is another test </task>
-<task name="GTout">Make GregTech fun again </task>
-<task naem="Foo">Bar</task>
-</LocalChecklist>
+<checklist version="1.0">
+    <task name="demo" enablei18n="true">
+        This is a demo task.
+        <i18n code="zh_CN">
+            这是一个示例任务。
+        </i18n>
+    </task>
+</checklist>
 ````
 
-`LocalChecklist`: mark for a local checklist. If you are a server owner, you may want to use `RemoteChecklist` instead; however the `RemoteChecklist` feature is still developing.
-
-`task`: Basic `Element`. The attribute `name` is the task name, and the text content is the task description.
+`task`: Basic `Element`. The attribute `name` is the task name, and the text content is the task description.  
+`i18n`: Internationalization support. The attribute `code` shall follow ISO-639. Text content is translation.
